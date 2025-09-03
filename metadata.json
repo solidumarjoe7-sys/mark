@@ -1,0 +1,7 @@
+{
+  "name": "Live Object Detector",
+  "description": "A mobile-first web app that uses your camera and a Teachable Machine model to detect objects in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
